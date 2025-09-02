@@ -1,0 +1,215 @@
+/* Reset Defaults */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body Styling */
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #050c1b;
+  color: #fff;
+  overflow-x: hidden;
+  text-align: center;
+}
+
+/* Particle Canvas */
+#bg {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+}
+
+/* Title & Subtitle */
+.hero {
+  padding: 30px 10px;
+}
+
+.title {
+  font-size: 2.5rem;
+  color: #00f5ff;
+  text-shadow: 0 0 15px rgba(0, 245, 255, 0.7);
+}
+
+.subtext {
+  font-size: 1.1rem;
+  color: #a9f0ff;
+  margin-top: 10px;
+}
+
+/* Info Box */
+.info-box {
+  margin: 25px auto;
+  padding: 16px;
+  background: rgba(255, 255, 255, 0.07);
+  box-shadow: 0 0 15px rgba(0, 245, 255, 0.3);
+  border-radius: 12px;
+  max-width: 600px;
+  font-size: 1rem;
+  color: #e5f6ff;
+}
+
+/* 3D Model Section */
+.model-section {
+  margin: 30px 0;
+  display: flex;
+  justify-content: center;
+}
+
+.sketchfab-container {
+  width: 90%;
+  max-width: 650px;
+  aspect-ratio: 16/9;
+  box-shadow: 0 0 20px rgba(0, 245, 255, 0.3);
+  border-radius: 15px;
+  overflow: hidden;
+}
+
+.sketchfab-container iframe {
+  width: 100%;
+  height: 100%;
+  border: none;
+}
+
+/* Phases Section Layout */
+.phases-section {
+  display: flex;
+  flex-direction: column; /* Stacked layout */
+  align-items: center;
+  gap: 25px;
+  margin: 35px auto;
+  width: 100%;
+  max-width: 400px;
+}
+
+/* Flip Card Container */
+.flip-card {
+  background-color: transparent;
+  width: 250px;
+  height: 250px;
+  perspective: 1000px;
+  cursor: pointer;
+}
+
+/* Inner Flip Mechanism */
+.flip-card-inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  text-align: center;
+  transition: transform 0.6s;
+  transform-style: preserve-3d;
+}
+
+/* Add Flipped State */
+.flip-card.flipped .flip-card-inner {
+  transform: rotateY(180deg);
+}
+
+/* Card Faces */
+.flip-card-front,
+.flip-card-back {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  border-radius: 20px;
+  backface-visibility: hidden;
+  overflow: hidden;
+  box-shadow: 0 0 20px rgba(0, 245, 255, 0.5);
+}
+
+/* Front Face */
+.flip-card-front {
+  background: rgba(255, 255, 255, 0.07);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.flip-card-front img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 20px;
+}
+
+.flip-card-front h3 {
+  position: absolute;
+  bottom: 10px;
+  left: 0;
+  right: 0;
+  color: #fff;
+  font-size: 1.1rem;
+  text-shadow: 0 0 10px rgba(0, 245, 255, 0.7);
+}
+
+/* Back Face */
+.flip-card-back {
+  background: rgba(0, 245, 255, 0.08);
+  color: #e5f6ff;
+  transform: rotateY(180deg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 18px;
+  font-size: 1rem;
+  line-height: 1.4rem;
+}
+
+/* Buttons Section */
+.button-section {
+  margin: 35px 0;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+/* Glowing Gradient Buttons */
+.button-section button {
+  padding: 12px 25px;
+  border: none;
+  outline: none;
+  background: linear-gradient(145deg, #00eaff 0%, #ff00cc 100%);
+  border-radius: 12px;
+  color: #fff;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: 0.3s ease;
+  box-shadow: 0 0 20px rgba(0, 245, 255, 0.5);
+}
+
+/* Hover Effect */
+.button-section button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 35px rgba(0, 245, 255, 0.8);
+}
+
+/* Mobile Responsive */
+@media screen and (max-width: 768px) {
+  .title {
+    font-size: 2rem;
+  }
+
+  .info-box {
+    width: 90%;
+    font-size: 0.95rem;
+  }
+
+  .sketchfab-container {
+    width: 95%;
+  }
+
+  .flip-card {
+    width: 220px;
+    height: 220px;
+  }
+
+  .button-section {
+    flex-direction: column;
+    gap: 15px;
+  }
+}

@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Meiosis - 3D Interactive Page</title>
+    <link rel="stylesheet" href="meiosis.css" />
+</head>
+<body>
+    <canvas id="bg"></canvas>
+
+    <section class="title">
+        <!-- Title -->
+        <h1 class="page-title">Meiosis</h1>
+        <p class="subtext">A 3D Interactive Visualization of Meiosis</p>
+
+        <!-- Info Box -->
+        <div class="info-box">
+            <p>
+                Meiosis is a special type of cell division that reduces the chromosome number by half, producing four gamete cells.
+                It is essential for sexual reproduction and genetic diversity.
+            </p>
+        </div>
+
+        <!-- 3D Model -->
+        <div class="model-container">
+            <div class="sketchfab-embed-wrapper">
+                <iframe title="Meiosis Cell division Vector diagram"
+                    frameborder="0" allowfullscreen mozallowfullscreen="true"
+                    webkitallowfullscreen="true"
+                    allow="autoplay; fullscreen; xr-spatial-tracking"
+                    xr-spatial-tracking execution-while-out-of-viewport
+                    execution-while-not-rendered web-share
+                    src="https://sketchfab.com/models/f1776db946a242e8beae57b1c8934424/embed">
+                </iframe>
+            </div>
+        </div>
+
+        <!-- Flip Cards -->
+        <div class="cards-container">
+            <div class="flip-card">
+                <div class="flip-card-inner">
+                    <div class="flip-card-front">
+                        <img src="prophase1.jpg" alt="Prophase I" />
+                        <h3>Prophase I</h3>
+                    </div>
+                    <div class="flip-card-back">
+                        Homologous chromosomes pair and exchange genetic material.
+                    </div>
+                </div>
+            </div>
+
+            <div class="flip-card">
+                <div class="flip-card-inner">
+                    <div class="flip-card-front">
+                        <img src="metaphase1.jpg" alt="Metaphase I" />
+                        <h3>Metaphase I</h3>
+                    </div>
+                    <div class="flip-card-back">
+                        Chromosomes align at the metaphase plate in pairs.
+                    </div>
+                </div>
+            </div>
+
+            <div class="flip-card">
+                <div class="flip-card-inner">
+                    <div class="flip-card-front">
+                        <img src="anaphase1.jpg" alt="Anaphase I" />
+                        <h3>Anaphase I</h3>
+                    </div>
+                    <div class="flip-card-back">
+                        Homologous chromosomes separate and move to opposite poles.
+                    </div>
+                </div>
+            </div>
+
+            <div class="flip-card">
+                <div class="flip-card-inner">
+                    <div class="flip-card-front">
+                        <img src="telophase1.jpg" alt="Telophase I" />
+                        <h3>Telophase I</h3>
+                    </div>
+                    <div class="flip-card-back">
+                        Two haploid cells are formed after cytokinesis.
+                    </div>
+                </div>
+            </div>
+
+            <div class="flip-card">
+                <div class="flip-card-inner">
+                    <div class="flip-card-front">
+                        <img src="prophase2.jpg" alt="Prophase II" />
+                        <h3>Prophase II</h3>
+                    </div>
+                    <div class="flip-card-back">
+                        A new spindle apparatus forms in each haploid cell.
+                    </div>
+                </div>
+            </div>
+
+            <div class="flip-card">
+                <div class="flip-card-inner">
+                    <div class="flip-card-front">
+                        <img src="metaphase2.jpg" alt="Metaphase II" />
+                        <h3>Metaphase II</h3>
+                    </div>
+                    <div class="flip-card-back">
+                        Chromosomes align individually at the metaphase plate.
+                    </div>
+                </div>
+            </div>
+
+            <div class="flip-card">
+                <div class="flip-card-inner">
+                    <div class="flip-card-front">
+                        <img src="anaphase2.jpg" alt="Anaphase II" />
+                        <h3>Anaphase II</h3>
+                    </div>
+                    <div class="flip-card-back">
+                        Sister chromatids finally separate and move apart.
+                    </div>
+                </div>
+            </div>
+
+            <div class="flip-card">
+                <div class="flip-card-inner">
+                    <div class="flip-card-front">
+                        <img src="telophase2.jpg" alt="Telophase II" />
+                        <h3>Telophase II</h3>
+                    </div>
+                    <div class="flip-card-back">
+                        Four genetically unique haploid cells are formed.
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Buttons -->
+        <div class="button-container">
+            <button id="mitosis-btn">Mitosis</button>
+            <button id="home-btn">Home</button>
+            <button id="quiz-btn">Quiz</button>
+        </div>
+    </section>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="meiosis.js" defer></script>
+</body>
+</html>

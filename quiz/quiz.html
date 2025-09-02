@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mitosis & Meiosis Quiz</title>
+    <link rel="stylesheet" href="quiz-style.css" />
+</head>
+<body>
+    <div id="particles-js"></div>
+
+    <div class="quiz-container">
+        <h1 class="quiz-title">Mitosis & Meiosis Quiz</h1>
+
+        <!-- Score Bar -->
+        <div class="score-bar">
+            <div id="score-fill"></div>
+        </div>
+        <p id="score-text">Score: 0 / 4</p>
+
+        <div id="quiz"></div>
+        <button id="next-btn" class="hidden">Next Question</button>
+        <div id="result" class="hidden"></div>
+        <button id="retry-btn" class="hidden">Retry Quiz</button>
+
+        <!-- New View Summary Button -->
+        <div class="summary-btn-container">
+            <button id="view-summary-btn" class="hidden">View Summary</button>
+        </div>
+    </div>
+
+    <!-- Particles.js from CDN -->
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <script src="quiz.js"></script>
+    <script src="quiz-particles.js"></script>
+</body>
+</html>
